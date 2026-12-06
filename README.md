@@ -1,8 +1,8 @@
 # Last Slice, One Line
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
-[![make.fun bounty](https://make.fun/badge/bounty.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
-[![make.fun entry](https://make.fun/badge/entry.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
+[![make.fun · u-adzinsyariif-last-slice-one-line-12be72c5](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
+[![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Takoyaki061/make-fun-last-slice-line/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
+[![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Takoyaki061/make-fun-last-slice-line/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
 One line, in the voice of the last slice of pizza nobody took:
 
